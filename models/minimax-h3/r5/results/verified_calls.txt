@@ -1,0 +1,7 @@
+R5 dual calls=1000 beta=0 gate=0 audio=[8270,9476)
+R5 dual calls=1000 beta=0.25 gate=0.1 audio=[8270,9476)
+R5 dual calls=1000 beta=0.5 gate=0.1 audio=[8270,9476)
+R5 dual calls=1000 beta=0.5 gate=0.2 audio=[8270,9476)
+R5 dual calls=1000 beta=1 gate=0.05 audio=[8270,9476)
+R5 dual calls=1000 beta=1 gate=0.1 audio=[8270,9476)
+R5 dual calls=1000 beta=1 gate=0.2 audio=[8270,9476)

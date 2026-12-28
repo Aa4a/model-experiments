@@ -1,0 +1,20 @@
+# Model Experiments
+
+按模型整理实验代码、运行环境、对照组与评测结果。每个模型独立维护依赖和实验矩阵。
+
+| 模型 | 实验 | 当前结论 |
+| --- | --- | --- |
+| [MiniMax H3 Ref2VA](models/minimax-h3/) | [StripeAttn](models/minimax-h3/stripe.md) | 15 秒样本端到端耗时降低 23.94% |
+| MiniMax H3 Ref2VA | [R0–R4 音频偏置](models/minimax-h3/r4/) | 共用 Softmax，音频影响可调 |
+| MiniMax H3 Ref2VA | [R5 独立双 Softmax](models/minimax-h3/r5/) | 单次 CUDA 调用，尚未证明同步质量改善 |
+
+## 新增实验
+
+1. 复制 [模型模板](templates/model/README.md) 至 models/模型名/README.md，在上表登记。
+2. 每个实验使用独立子目录，记录输入规格、软硬件、基线、变量、命令和失败案例。
+3. 可分享的参数放在 api/，指标放在 results/。原始素材、提示词、权重、密钥和编译产物留在仓库外。
+4. 运行 python tools/check.py 做离线检查。使用独立环境和相同硬件复测，冷启动单列。
+
+## 许可
+
+原创代码采用 [MIT](LICENSE)。第三方代码保留各自许可，详见 [FlashAttention BSD-3-Clause](models/minimax-h3/H3FusedAudio/LICENSE.flash-attn)。模型、权重、媒体与第三方评测模型不随本仓库分发。

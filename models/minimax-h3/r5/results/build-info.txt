@@ -1,0 +1,14 @@
+v31     0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+v31 ptxas info    : Used 245 registers, used 1 barriers
+v32     0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+v32 ptxas info    : Used 222 registers, used 1 barriers
+v33     0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+v33 ptxas info    : Used 218 registers, used 1 barriers
+t64     0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+t64 ptxas info    : Used 223 registers, used 1 barriers
+t96     0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+t96 ptxas info    : Used 240 registers, used 1 barriers
+t128     0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+t128 ptxas info    : Used 251 registers, used 1 barriers
+t32     0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+t32 ptxas info    : Used 214 registers, used 1 barriers
