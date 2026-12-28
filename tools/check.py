@@ -1,6 +1,8 @@
 """Offline validation: no GPU or network required."""
 import ast
 import json
+import subprocess
+import sys
 from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
@@ -25,3 +27,5 @@ for phase, count in [("r4", 4), ("r5", 8)]:
 assert len(json.loads((h/"r5/results/distribution.json").read_text())) == 50
 assert len((h/"r5/results/verified_calls.txt").read_text().splitlines()) == 7
 print("OK: Python syntax, JSON, 12 workflows, 50 layers, 7 R5 runs")
+
+subprocess.run([sys.executable, str(root / "tools/check_quantization.py")], check=True)

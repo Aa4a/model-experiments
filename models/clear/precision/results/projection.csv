@@ -1,0 +1,5 @@
+variant,dit_s,decode_s,wall_s,process_s,allocated_gib
+bf16,43.781,18.612,110.779,121.94,11.747
+late4,34.909,18.647,101.875,113.29,10.809
+late4_decoder4,34.647,18.533,101.494,113.12,10.809
+all_projections_decoder4,29.133,18.545,98.078,109.50,9.654

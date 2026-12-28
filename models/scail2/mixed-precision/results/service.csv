@@ -1,0 +1,4 @@
+input_s,width,height,output_frames,processing_s,gpu_gib,note
+8.767,384,672,141,163.23,15.126,accepted
+15,384,672,241,365.82,14.591,before_frame_cap
+15,384,672,240,367.56,,after_frame_cap

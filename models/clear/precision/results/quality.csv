@@ -1,0 +1,4 @@
+reference,candidate,gate_iou,flipped_pixels,psnr_db,mask_mae_255
+bf16,late4,0.8964,,32.24,6.61
+late4,late4_decoder4,,0,41.11,1.86
+bf16,all_projections_decoder4,0.4448,,21.27,15.84

@@ -1,0 +1,25 @@
+{
+  "duration_s": 8.767,
+  "canvas": [
+    384,
+    672
+  ],
+  "frames": 141,
+  "seed": 42,
+  "sampler": "euler",
+  "steps": 6,
+  "cfg": 1,
+  "fps": 16,
+  "lora": {
+    "DPO": 1.0,
+    "LightX2V": 0.8
+  },
+  "projections": 1920,
+  "reused": 768,
+  "ffn_specialized_calls": 240,
+  "offline_repeats_s": [
+    161.798,
+    162.013
+  ],
+  "gpu_gib": 15.22
+}

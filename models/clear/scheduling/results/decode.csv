@@ -1,0 +1,5 @@
+width,height,frames,padded,before_s,after_s,same_video_and_masks
+1280,720,90,149,27.220,21.026,True
+720,720,274,285,42.358,40.388,True
+1080,1920,450,489,102.561,97.681,True
+1280,720,587,625,113.298,106.638,True

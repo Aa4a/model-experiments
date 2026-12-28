@@ -7,6 +7,12 @@
 | [MiniMax H3 Ref2VA](models/minimax-h3/) | [StripeAttn](models/minimax-h3/stripe.md) | 15 秒样本端到端耗时降低 23.94% |
 | MiniMax H3 Ref2VA | [R0–R4 音频偏置](models/minimax-h3/r4/) | 共用 Softmax，音频影响可调 |
 | MiniMax H3 Ref2VA | [R5 独立双 Softmax](models/minimax-h3/r5/) | 单次 CUDA 调用，尚未证明同步质量改善 |
+| [CLEAR 去字幕](models/clear/) | [FFN、Gate 和 VAE 精度](models/clear/precision/) | 44.50 秒字幕带，混合 FFN 变为全 NVFP4 后耗时降低 2.92% |
+| CLEAR 去字幕 | [切段与 VAE 分组](models/clear/scheduling/) | 101 条记录含 8 次显存不足，可按显存预算回放 |
+| [SCAIL-2 转绘](models/scail2/) | [混合精度与算子优化](models/scail2/mixed-precision/) | 8.767 秒竖屏离线样片，累计 461.34 → 161.91 秒 |
+| SCAIL-2 转绘 | [向量化激活打包](models/scail2/packing/) | 9.17 秒方形样片，328.47 → 204.34 秒，成片哈希一致 |
+
+运行 `python tools/check.py` 可离线核对数据。各模型页面列出对应的 GPU 测试条件。
 
 ## 新增实验
 

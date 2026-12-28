@@ -1,0 +1,5 @@
+case,duration_s,width,height,before_s,after_s,tracking_s,same_mp4
+style,9.17,512,512,328.47,204.34,,True
+replace,15,384,672,,394.20,,
+render_and_compose,15,384,672,574.11,373.95,49.98,True
+portrait,8.767,384,672,,181.55,,
