@@ -29,3 +29,4 @@ assert len((h/"r5/results/verified_calls.txt").read_text().splitlines()) == 7
 print("OK: Python syntax, JSON, 12 workflows, 50 layers, 7 R5 runs")
 
 subprocess.run([sys.executable, str(root / "tools/check_quantization.py")], check=True)
+subprocess.run([sys.executable, str(h / "audio/verify.py")], check=True)

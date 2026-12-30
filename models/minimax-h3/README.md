@@ -1,6 +1,8 @@
 # MiniMax H3 Ref2VA
 
-[StripeAttn](stripe.md) · [R0–R4](r4/) · [R5](r5/)
+[StripeAttn](stripe.md) · [R0–R4](r4/) · [R5](r5/) · [R6–R10 音频对齐与量化](audio/)
+
+## R0–R5 推理环境
 
 Linux x86_64，Python 3.12，PyTorch 2.12.1+cu130，CUDA 13.0，ComfyUI 0.50.0，SM120。RTX 6000D 与 RTX PRO 6000 Blackwell Server Edition 分开测试。权重来自 [rockerBOO](https://huggingface.co/rockerBOO/minimax-h3-nvfp4-convrot) 和 [Comfy-Org](https://huggingface.co/Comfy-Org/MiniMax-H3)，文件名见 API JSON。请核对上游许可。
 

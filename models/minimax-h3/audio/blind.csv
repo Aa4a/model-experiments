@@ -1,0 +1,8 @@
+candidate,control,win,tie,loss,uncertain,missing
+qat,native,0,2,6,0,0
+qat,dual,2,1,4,1,0
+dual,joint,1,3,4,0,0
+dual-ref,joint-ref,2,4,0,1,1
+qat,qat-ref,8,0,0,0,0
+dual,dual-ref,6,1,1,0,0
+joint,joint-ref,7,1,0,0,0
