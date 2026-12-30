@@ -1,6 +1,6 @@
 # MiniMax H3 Ref2VA
 
-[StripeAttn](stripe.md) · [R0–R4](r4/) · [R5](r5/) · [R6–R10 音频对齐与量化](audio/)
+[StripeAttn](stripe.md) · [R0–R4](r4/) · [R5](r5/) · [R6–R10 音频对齐与量化](audio/) · [音视频量化敏感度](audio/sensitivity.md)
 
 ## R0–R5 推理环境
 

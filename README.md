@@ -8,6 +8,7 @@
 | MiniMax H3 Ref2VA | [R0–R4 音频偏置](models/minimax-h3/r4/) | 共用 Softmax，音频影响可调 |
 | MiniMax H3 Ref2VA | [R5 独立双 Softmax](models/minimax-h3/r5/) | 单次 CUDA 调用，尚未证明同步质量改善 |
 | MiniMax H3 Ref2VA | [R6–R10 音频对齐与量化](models/minimax-h3/audio/) | R9 合并版 Dual QAT 对原版 0 胜、2 平、6 负，含 R10 强度消融 |
+| MiniMax H3 Ref2VA | [音视频量化敏感度的六个数学机制](models/minimax-h3/audio/sensitivity.md) · [相关研究](models/minimax-h3/audio/evidence.md) | 解释为何画面仍合理时声音可能失真，列出验证对照 |
 | [CLEAR 去字幕](models/clear/) | [FFN、Gate 和 VAE 精度](models/clear/precision/) | 44.50 秒字幕带，混合 FFN 变为全 NVFP4 后耗时降低 2.92% |
 | CLEAR 去字幕 | [切段与 VAE 分组](models/clear/scheduling/) | 101 条记录含 8 次显存不足，可按显存预算回放 |
 | [SCAIL-2 转绘](models/scail2/) | [混合精度与算子优化](models/scail2/mixed-precision/) | 8.767 秒竖屏离线样片，累计 461.34 → 161.91 秒 |
